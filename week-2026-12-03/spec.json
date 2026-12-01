@@ -1,0 +1,38 @@
+{
+ "carousel": {
+  "cover": {"hook": "37% of holiday shoppers find gift ideas on social. Are you in?", "label": "5 social updates worth knowing right now", "date": "Dec 3"},
+  "slides": [
+   {"type":"stat","tag":"News 01 · Meta","number":"37%","number_size":190,"headline":"of festive shoppers use [[social for gift ideas]]",
+    "sub":"Meta's Ipsos survey of 14,473 shoppers puts social just behind search engines at 41% and ahead of TV ads at 27%.",
+    "source":"Meta and Ipsos, via Social Media Today, Nov 24"},
+   {"type":"stat","tag":"News 02 · TikTok","number":"210%+","number_size":170,"headline":"growth in #pinkchristmas posts, a [[holiday trend]]",
+    "sub":"TikTok also says #diychristmas is up over 80% and #cozychristmas is up over 170%. Whimsy is in this season.",
+    "source":"TikTok, via Social Media Today, Nov 23"},
+   {"type":"stat","tag":"News 03 · YouTube","number":"All","number_size":190,"headline":"creators can now add [[custom Shorts thumbnails]]",
+    "sub":"Upload one when you publish, change it later, or pick a suggested frame. Ask Studio can brainstorm ideas.",
+    "source":"Social Media Today, Nov 24"},
+   {"type":"stat","tag":"News 04 · WhatsApp","number":"14 days","number_size":150,"headline":"is how far ahead you can [[schedule a message]]",
+    "sub":"Messages can be scheduled from 10 minutes to 14 days out, in 1:1 and group chats. Rolling out over the coming weeks.",
+    "source":"WhatsApp, via Social Media Today, Nov 29"},
+   {"type":"stat","tag":"News 05 · LinkedIn","number":"Dec 20","number_size":170,"headline":"is when LinkedIn [[trims connection exports]]",
+    "sub":"Downloads will drop connections' email addresses, companies and titles. Export your full file before then.",
+    "source":"LinkedIn, via Social Media Today, Nov 30"}
+  ],
+  "take": {"headline":"Plan for the [[gift search]]","sub":"Shoppers are looking on social now. Put one clear, shoppable post in front of them before the holidays hit."},
+  "cta": {"headline":"Comment [[UPDATE]] and I'll send you the full list","sub":"All five updates, with the sources, in one place.","keyword":"UPDATE"}
+ },
+ "stories": [
+  {"name":"story-thu","type":"quick","chip":"Quick take","number":"20","headline":"X carousels hold up to [[20 items]]",
+   "sub":"X rolled out side-scrolling carousels of images or videos to all users, plus clipping with commentary and a new video editor.","source":"Social Media Today, Nov 28"},
+  {"name":"story-fri","type":"poll","headline":"Will you add [[custom thumbnails]] to your Shorts?","context":"YouTube now lets every creator upload a custom Shorts thumbnail."},
+  {"name":"story-sat","type":"quick","chip":"Quick take","headline":"YouTube brings [[Ask YouTube]] to livestreams",
+   "sub":"Viewers can ask questions about what is on screen without pausing the stream. It is live on select streams only.","source":"Social Media Today, Nov 30"},
+  {"name":"story-sun","type":"quick","chip":"Quick take","headline":"Mosseri's tip: ask Muse for [[content ideas]]",
+   "sub":"Tell Muse your goal, ask for 10 to 50 ideas, then say which you like and iterate.","source":"Social Media Today, Nov 22"},
+  {"name":"story-mon","type":"poll","headline":"Do you find gift ideas on [[social media]]?","context":"Meta says 37% of festive shoppers use social for gift discovery."},
+  {"name":"story-tue","type":"quick","chip":"Quick take","headline":"Instagram for TV [[reaches India]]",
+   "sub":"The app is coming to Apple TV, Amazon Fire TV and Google TV devices there, as Instagram pushes longer viewing.","source":"Social Media Today, Nov 30"},
+  {"name":"story-wed","type":"quick","chip":"My take","headline":"Make one post [[gift ready]]","size":90,
+   "sub":"A clear product, a clear price and a clear next step. Test it on a real post this week."}
+ ]
+}
