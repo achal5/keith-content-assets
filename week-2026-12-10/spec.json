@@ -1,0 +1,138 @@
+{
+ "carousel": {
+  "cover": {
+   "hook": "Unlabeled AI can now cost you reach. Are you in?",
+   "label": "5 social updates worth knowing right now",
+   "date": "Dec 10"
+  },
+  "slides": [
+   {
+    "type": "stat",
+    "tag": "News 01 · TikTok",
+    "number": "255%+",
+    "number_size": 190,
+    "headline": "jump in TikTok Shop [[LIVE sales]]",
+    "sub": "Year over year, during TikTok's Black Friday and Cyber Monday event. More than 2.5 million creators took part.",
+    "source": "TikTok Newsroom, Dec 2"
+   },
+   {
+    "type": "news",
+    "tag": "News 02 · Instagram",
+    "headline": "Unlabeled AI can [[lose reach]]",
+    "sub": "Realistic AI content without a label is now ineligible for recommendations. Photorealistic AI images need one too.",
+    "image": "img/ig-labels.png",
+    "fit": "contain",
+    "image_bg": "#000000",
+    "image_h": 430,
+    "icon": "search",
+    "source": "Instagram for Creators, Dec 2"
+   },
+   {
+    "type": "news",
+    "tag": "News 03 · Threads",
+    "headline": "Threads explains [[who sees you]]",
+    "sub": "Early response affects how widely a post spreads, and replies can be recommended on their own. Be specific and share your view.",
+    "image": "img/threads.png",
+    "fit": "contain",
+    "image_bg": "#000000",
+    "image_h": 430,
+    "icon": "chat",
+    "source": "Meta Newsroom, Dec 7"
+   },
+   {
+    "type": "news",
+    "tag": "News 04 · LinkedIn",
+    "headline": "LinkedIn is adding [[bold text]]",
+    "sub": "Post previews and long-form view insights are coming too, plus a new way to explore topic feeds.",
+    "image": "img/linkedin.png",
+    "fit": "contain",
+    "image_bg": "#91c3f4",
+    "image_h": 430,
+    "icon": "megaphone",
+    "source": "Social Media Today, Dec 6"
+   },
+   {
+    "type": "news",
+    "tag": "News 05 · YouTube",
+    "headline": "YouTube Insights [[spots trends]]",
+    "sub": "Google AI surfaces rising topics and creator conversations. Rolling out to eligible advertisers and agencies.",
+    "image": "img/yt-insights.png",
+    "fit": "contain",
+    "image_bg": "#e9f6f2",
+    "image_h": 430,
+    "icon": "trend",
+    "source": "Google Ads blog, Dec 3"
+   }
+  ],
+  "take": {
+   "headline": "Be clear about [[what's AI]]",
+   "sub": "Label realistic AI before you post, then add your own point of view. Platforms are asking for both."
+  },
+  "cta": {
+   "headline": "Comment [[UPDATE]] and I'll send you the full list",
+   "sub": "All five updates, with the sources, in one place.",
+   "keyword": "UPDATE"
+  }
+ },
+ "stories": [
+  {
+   "name": "story-thu",
+   "type": "quick",
+   "chip": "Quick take",
+   "number": "42%",
+   "headline": "of LinkedIn posts [[flagged as AI]]",
+   "sub": "That is what GPTZero's detector found from July to October, in posts scanned by users of its browser extension.",
+   "source": "GPTZero, Dec 3"
+  },
+  {
+   "name": "story-fri",
+   "type": "poll",
+   "headline": "Do you label your [[AI content]]?",
+   "context": "Instagram now limits recommendations for unlabeled realistic AI."
+  },
+  {
+   "name": "story-sat",
+   "type": "news",
+   "chip": "Social news",
+   "headline": "YouTube cuts [[AI tracks]] from payouts",
+   "sub": "Fully AI tracks are being excluded from music subscription payouts. A new tool also detects copies of participating artists' singing voices.",
+   "image": "img/yt-music.png",
+   "fit": "contain",
+   "image_bg": "#ffecec",
+   "source": "YouTube Blog, Dec 4"
+  },
+  {
+   "name": "story-sun",
+   "type": "quick",
+   "chip": "Quick take",
+   "headline": "TikTok tests [[comment search]]",
+   "sub": "Some searches show a featured comments box with top reactions. It is only a test, but worth watching if people talk about your brand.",
+   "source": "Social Media Today, Dec 7"
+  },
+  {
+   "name": "story-mon",
+   "type": "poll",
+   "headline": "Would you try [[LIVE selling]]?",
+   "context": "TikTok says LIVE sales rose more than 255% during its holiday shopping event."
+  },
+  {
+   "name": "story-tue",
+   "type": "news",
+   "chip": "Social news",
+   "headline": "Facebook tightens [[AI labels]]",
+   "sub": "Unlabeled realistic AI can lose recommendations. There is also a new AI-generated Page label for Pages featuring AI-made people.",
+   "image": "img/fb-labels.png",
+   "fit": "contain",
+   "image_bg": "#0865fe",
+   "source": "Facebook for Creators, Dec 2"
+  },
+  {
+   "name": "story-wed",
+   "type": "quick",
+   "chip": "My take",
+   "headline": "Check your [[AI labels]]",
+   "size": 90,
+   "sub": "Before your next post, ask: could someone mistake this for real? If yes, label it."
+  }
+ ]
+}
